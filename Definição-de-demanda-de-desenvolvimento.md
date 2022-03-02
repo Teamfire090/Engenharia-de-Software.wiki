@@ -29,3 +29,5 @@ Critérios: o site necessita de um ótimo desempenho, possuir um banco de dados 
 **8. Avalie os riscos**
 
 Queda do site dos servidores e estar fora do ar impedindo o uso das pessoas e causando um descontentamento com o software, um site com baixo desempenho e lentidão causará um êxodo de usuários, risco de um projeto não muito aceito pelo público. 
+
+![Canva do Projeto](https://media.discordapp.net/attachments/669380625249075203/948693221691781180/unknown.png?width=837&height=559)

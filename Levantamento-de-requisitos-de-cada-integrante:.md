@@ -1,4 +1,4 @@
-### Os 3 integrantes do grupo realizaram uma lista de requisitos com pelo 8 itens para cada um. Em seguida, unimos as listas em uma só e ordenamos por maior relevância para o projeto baseado na quantidade de repetições de cada item que foi gerada.
+**Os 3 integrantes do grupo realizaram uma lista de requisitos com pelo 8 itens para cada um. Em seguida, unimos as listas em uma só e ordenamos por maior relevância para o projeto baseado na quantidade de repetições de cada item que foi gerada.**
 
 Lista gerada por cada colaborador:
 
@@ -26,10 +26,6 @@ Lista gerada por cada colaborador:
 
 2.precisa de uma ferramenta de busca para safj
 
-1.a busca não pode demorar mais de 1s
-
-2.O site tem uma barra de busca específica para usuários. (1)
-
 3.pode criar uma conta
 
 4.pode comentar em algum filme, serie e jogo
@@ -52,6 +48,11 @@ fontes. (1)
 12.O site deve ter uma opção de favoritar algum jogo, anime, serie ou filme. (1)
 
 13.O site deve ter uma opção de seguir um usuário da plataforma. (1)
+
+14.a busca não pode demorar mais de 1s
+
+15.O site tem uma barra de busca específica para usuários. (1)
+
 
 ## _**Guilherme:**_
 

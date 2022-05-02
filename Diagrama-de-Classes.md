@@ -1,0 +1,1 @@
+![Diagrama de Classes](https://media.discordapp.net/attachments/669380625249075203/970394726610137118/unknown.png?width=595&height=559)

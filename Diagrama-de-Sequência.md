@@ -2,4 +2,4 @@
 
 
 ***
-![Diagrama de Sequência](https://media.discordapp.net/attachments/669380625249075203/970505431283806270/unknown.png)
+![Diagrama de Sequência](https://cdn.discordapp.com/attachments/669380625249075203/970870747578916904/unknown.png)
